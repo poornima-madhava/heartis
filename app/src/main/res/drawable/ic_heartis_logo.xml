@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- Dark Squircle Base -->
+    <path
+        android:pathData="M128,16 L384,16 A112,112 0 0,1 496,128 L496,384 A112,112 0 0,1 384,496 L128,496 A112,112 0 0,1 16,384 L16,128 A112,112 0 0,1 128,16 Z"
+        android:strokeWidth="3"
+        android:strokeColor="#1E293B">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="512"
+                android:endY="512"
+                android:type="linear">
+                <item android:color="#FF0B1326" android:offset="0" />
+                <item android:color="#FF060A16" android:offset="0.55" />
+                <item android:color="#FF03050B" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Outer Telemetry Ring -->
+    <path
+        android:pathData="M256,112 A144,144 0 1,1 255.9,112"
+        android:strokeWidth="2"
+        android:strokeColor="#334155" />
+
+    <!-- Active Crimson-to-Cyan Telemetry Arc -->
+    <path
+        android:pathData="M256,112 A144,144 0 1,1 132,329"
+        android:strokeWidth="10"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="132"
+                android:startY="112"
+                android:endX="400"
+                android:endY="360"
+                android:type="linear">
+                <item android:color="#FFFF2A55" android:offset="0" />
+                <item android:color="#FFE11D48" android:offset="0.55" />
+                <item android:color="#FF38BDF8" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Cardinal Calibration Ticks -->
+    <path
+        android:pathData="M256,86 L256,100 M256,412 L256,426 M86,256 L100,256 M412,256 L426,256"
+        android:strokeWidth="3"
+        android:strokeColor="#64748B"
+        android:strokeLineCap="round" />
+
+    <!-- Centered Sculpted Heart -->
+    <path
+        android:pathData="M256,348 C256,348 164,288 164,224 C164,192 189,168 220,168 C239,168 250,178 256,189 C262,178 273,168 292,168 C323,168 348,192 348,224 C348,288 256,348 256,348 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="180"
+                android:startY="175"
+                android:endX="335"
+                android:endY="340"
+                android:type="linear">
+                <item android:color="#FFFF4D6D" android:offset="0" />
+                <item android:color="#FFE11D48" android:offset="0.55" />
+                <item android:color="#FF881337" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Specular Heart Highlight -->
+    <path
+        android:pathData="M184,218 C184,198 199,184 218,184"
+        android:strokeWidth="5"
+        android:strokeColor="#66FFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- Crisp White ECG Pulse Wave -->
+    <path
+        android:pathData="M148,258 L206,258 L222,258 L234,222 L250,296 L266,236 L278,258 L364,258"
+        android:strokeWidth="7"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

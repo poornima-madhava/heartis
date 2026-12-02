@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">heartis</string>
+    <string name="header_title">heartis</string>
+    <string name="header_subtitle">• optical biometric monitor</string>
+    <string name="bpm_placeholder">--</string>
+    <string name="bpm_unit">BPM</string>
+    <string name="heart_icon_desc">Pulsing heart indicator</string>
+
+    <string name="zone_idle">Ready</string>
+    <string name="zone_detecting">Detecting Pulse…</string>
+    <string name="zone_low">LOW (&lt; 60 BPM)</string>
+    <string name="zone_normal">NORMAL RESTING (60–100)</string>
+    <string name="zone_elevated">ELEVATED (&gt; 100 BPM)</string>
+
+    <string name="zone_csv_low">Low</string>
+    <string name="zone_csv_normal">Normal</string>
+    <string name="zone_csv_elevated">Elevated</string>
+
+    <string name="status_initial">Place fingertip on rear sensor, then tap Play.</string>
+    <string name="status_permission_denied">Sensors permission denied. Enable in Settings.</string>
+    <string name="status_sensor_locked">Heart rate hardware unavailable on this device.</string>
+    <string name="status_sensor_detected">Sensor ready</string>
+    <string name="status_measuring">Searching for optical pulse signal…</string>
+    <string name="status_stabilizing">Stabilizing… %1$ds remaining (%2$s)</string>
+    <string name="status_locked_complete">Reading locked. Tap Save to log.</string>
+    <string name="status_failed">Unable to activate sensor.</string>
+    <string name="status_stopped">Measurement paused.</string>
+
+    <string name="acc_unreliable">Poor</string>
+    <string name="acc_low">Fair</string>
+    <string name="acc_medium">Good</string>
+    <string name="acc_high">Optimal</string>
+
+    <!-- Elevated Heart Rate Context Selector -->
+    <string name="elevated_reason_prompt">Elevated (&gt;100 BPM) — Select context:</string>
+    <string name="reason_workout">Workout</string>
+    <string name="reason_running">Running</string>
+    <string name="reason_illness">Illness / Fever</string>
+    <string name="reason_stress">Stress / Caffeine</string>
+    <string name="reason_none">Resting</string>
+
+    <!-- Medical Reference Guide -->
+    <string name="medical_guide_title">Resting Heart Rate Guide</string>
+    <string name="medical_guide_body">Standard adult resting heart rate ranges (American Heart Association / clinical consensus):\n\n• Low (Bradycardia): Below 60 BPM\nCommon in trained athletes or during deep rest. Can also occur with certain medications or conduction issues.\n\n• Normal Resting: 60 – 100 BPM\nTypical healthy adult range at rest. Lower values within this band generally reflect stronger cardiovascular efficiency.\n\n• Elevated (Tachycardia): Above 100 BPM\nNormal during exercise, running, fever/illness, dehydration, stress, or caffeine intake. Persistent resting readings above 100 BPM warrant medical evaluation.\n\nDisclaimer: heartis uses your phone\'s optical sensor for personal wellness tracking and is not a certified medical diagnostic device.</string>
+
+    <!-- Developer Attribution -->
+    <string name="dev_info_title">About heartis</string>
+    <string name="dev_info_body">heartis — Optical Biometric Monitor\nVersion 1.0 (Samsung Galaxy S9 Optical PPG Edition)\n\nDesigned &amp; Developed by:\nCMA Poornima Madhava\nAccountx Services • Bengaluru, India\n\nAll biometric logs are stored 100% locally on your device for complete data privacy.</string>
+    <string name="dev_footer_label">Developed by CMA Poornima Madhava • Accountx Services</string>
+
+    <string name="btn_clear">Clear</string>
+    <string name="desc_save">Save Reading</string>
+    <string name="desc_toggle">Measure</string>
+    <string name="desc_export">Export CSV</string>
+    <string name="desc_medical_info">Heart Rate Zone Guide</string>
+    <string name="desc_dev_info">Developer Information</string>
+
+    <string name="history_title">RECENT READINGS</string>
+    <string name="history_empty">Saved readings will appear here.</string>
+    <string name="row_bpm_format">%1$s BPM</string>
+    <string name="row_meta_format">%1$s</string>
+
+    <string name="log_count_empty">0 LOGGED</string>
+    <string name="log_count_single">1 LOGGED</string>
+    <string name="log_count_multiple">%1$d LOGGED</string>
+
+    <string name="toast_saved">Saved %1$d BPM</string>
+    <string name="toast_no_bpm">Measure a valid BPM first.</string>
+    <string name="toast_no_logs">No readings to export yet.</string>
+    <string name="toast_export_success">CSV exported.</string>
+    <string name="toast_export_failed">Export failed: %1$s</string>
+    <string name="toast_cleared">History cleared.</string>
+
+    <string name="dialog_clear_title">Clear Saved History?</string>
+    <string name="dialog_clear_message">Permanently delete all locally logged readings?</string>
+    <string name="dialog_confirm_delete">Delete</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_close">Close</string>
+</resources>
