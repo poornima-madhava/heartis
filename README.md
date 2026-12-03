@@ -1,6 +1,6 @@
 # heartis
 
-A clean, dark-mode optical biometric heart-rate monitor for Android with 10-second signal stabilization and local CSV logging. Built in Kotlin using Android Studio.
+An open-source, clean, dark-mode optical biometric heart-rate monitor for Android with 10-second signal stabilization and local CSV logging. Built in Kotlin using Android Studio.
 
 ---
 
